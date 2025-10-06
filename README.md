@@ -1,12 +1,58 @@
-# Metronome
-What is a Metronome? 
+# **Metronome**
 
-A metronome, from ancient Greek μέτρον (métron, "measure") and νέμω (némo, "I manage", "I lead"), is a device that produces an audible click or other sound at a regular interval that can be set by the user, typically in beats per minute (BPM). Musicians use the device to practice playing to a regular pulse. Metronomes typically include synchronized visual motion (e.g., swinging pendulum or blinking lights).
+## **Overview**
 
-A kind of metronome was among the inventions of Andalusian polymath Abbas ibn Firnas (810–887). In 1815, Johann Maelzel patented his mechanical, wind-up metronome as a tool for musicians, under the title "Instrument/Machine for the Improvement of all Musical Performance, called Metronome". In the 20th century, electronic metronomes and software metronomes were invented.
+A **metronome** is an essential tool for musicians, derived from the Ancient Greek terms $\mu\acute{\epsilon}\tau\rho o\nu$ (*métron*, "measure") and $\nu\acute{\epsilon}\mu\omega$ (*némo*, "I manage," or "I lead"). It is a device engineered to produce a precise, regular, and audible pulse, commonly set and measured in **beats per minute (BPM)**. This application serves as a modern, software-based iteration of this critical musical aid.
 
-Musicians practice with metronomes to improve their timing, especially the ability to stick to a regular tempo. Metronome practice helps internalize a clear sense of timing and tempo. Composers and conductors often use a metronome as a standard tempo reference—and may play, sing, or conduct to the metronome. The metronome is used by composers to derive beats per minute if they want to indicate that in a composition. Conductors use a metronome to note their preferred tempo in each section.
+---
 
-When interpreting emotion and other qualities in music, performers seldom play exactly on every beat; expressive, flexible rubato may be used at times. Typically, every beat of a musically expressive performance does not align exactly with each click of a metronome. This has led some musicians to criticize use of a metronome, because metronome time is different from musical time.
+## **Historical Context and Function**
 
-Source: https://en.wikipedia.org/wiki/Metronome
+The concept of a device for regulating musical time is ancient, with early forms credited to the Andalusian polymath **Abbas ibn Firnas** (810–887). The modern mechanical metronome was formalized and patented by **Johann Maelzel** in 1815 under the title "Instrument/Machine for the Improvement of all Musical Performance, called Metronome." The 20th century saw the evolution into **electronic and software metronomes**.
+
+The primary function of a metronome is to provide a reliable, consistent **tempo reference**. It is indispensable for:
+
+* **Practice and Timing:** Musicians use it to develop and internalize a strong, regular sense of **rhythm and tempo**, crucial for accurate performance.
+* **Composition and Directing:** Composers utilize it to accurately specify the desired **BPM** in a score. Conductors may use it to establish and communicate their preferred tempo for different sections of a piece.
+
+---
+
+## **Significance in Musical Performance**
+
+While a metronome is a standard for **technical precision**, it is important to note the distinction between mechanical time and expressive musical time. Advanced performance often incorporates **rubato** (expressive, flexible timing) to convey emotion, meaning that a performance may not strictly align with every metronome click. However, the metronome remains the fundamental tool for grounding a musician's timing before expressive variations are applied.
+
+---
+
+**Source:** [Wikipedia: Metronome](https://en.wikipedia.org/wiki/Metronome)
+
+**Pre-conditions:**
+- Go
+- Make
+- Git
+- Willing to learn
+
+# Installation
+
+1. **Clone the repository**:
+    ```bash
+    git clone https://github.com/leonamsimoes/metronome.git
+    cd metronome
+    ```
+
+2. **Install the project using Make**:
+    ```bash
+    make install
+    ```
+
+3. **Run the executable**:
+    After building, you will have the `metronome` binary ready to use.
+
+
+**Example: (default)**
+``metronome``
+
+**Example: (with parameters)**
+``metronome -bpm=60 -beat=4``
+
+**Example: (helper)**
+``metronome -help``
