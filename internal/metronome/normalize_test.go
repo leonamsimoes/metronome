@@ -46,7 +46,7 @@ func Test_metronome_Valid(t *testing.T) {
 			input: domain.Metronome{
 				BPM:   domain.BPMDefault,
 				Beats: domain.BeatDefault,
-				Timer: time.Duration(2 * time.Minute),
+				Timer: 2 * time.Minute,
 			},
 			expected: assert.NoError,
 		},
@@ -125,7 +125,7 @@ func Test_metronome_Valid(t *testing.T) {
 	}
 	for _, tt := range tests {
 		t.Run(tt.description, func(t *testing.T) {
-			mtr := metronome{
+			mtr := App{
 				myMetronome: tt.input,
 			}
 
@@ -165,7 +165,7 @@ func TestTimeOut(t *testing.T) {
 	}
 	for _, tt := range tests {
 		t.Run(tt.description, func(t *testing.T) {
-			m := metronome{
+			m := App{
 				myMetronome: tt.input,
 			}
 			result := m.TimeOut()

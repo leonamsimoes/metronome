@@ -11,7 +11,8 @@ import (
 	service "github.com/leonamsimoes/metronome/internal/metronome"
 )
 
-func Metronome() {
+// Execute executes the metronome system
+func Execute() {
 	main()
 }
 

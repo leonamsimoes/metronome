@@ -8,7 +8,7 @@ import (
 const oneHour = 60 * time.Minute
 
 // Valid returns nil in case of valid inputs
-func (m metronome) Valid() error {
+func (m App) Valid() error {
 	if err := m.isValidBeat(); err != nil {
 		return err
 	}
@@ -21,11 +21,11 @@ func (m metronome) Valid() error {
 }
 
 // TimeOut returns the metronome timer's timeout duration.
-func (m metronome) TimeOut() time.Duration {
+func (m App) TimeOut() time.Duration {
 	return m.myMetronome.Timer
 }
 
-func (m metronome) isValidBeat() error {
+func (m App) isValidBeat() error {
 	if m.myMetronome.Beats <= 0 || m.myMetronome.Beats > 12 {
 		return errors.New("beat should be 1 to 12")
 	}
@@ -33,7 +33,7 @@ func (m metronome) isValidBeat() error {
 	return nil
 }
 
-func (m metronome) isValidBPM() error {
+func (m App) isValidBPM() error {
 	if m.myMetronome.BPM < 15 {
 		return errors.New("bpm is to low, please check the input. (recommended values between 15 to 240)")
 	}
@@ -41,7 +41,7 @@ func (m metronome) isValidBPM() error {
 	return nil
 }
 
-func (m metronome) isValidTimer() error {
+func (m App) isValidTimer() error {
 	if m.myMetronome.Timer <= 0 || m.myMetronome.Timer > oneHour {
 		return errors.New("timer is invalid, please check the input. (recommended values are less than 60 minutes)")
 	}

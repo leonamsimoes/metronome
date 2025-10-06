@@ -36,9 +36,3 @@ version: # Printing the version
 	@echo "<.:: Versions ::.>"
 	go version ;
 	golangci-lint --version ;
-
-docker:
-	@echo "<.:: Docker Image ::.>"
-	docker build --tag ${FULL_DOCKER_REPOSITORY} -f misc/docker/Dockerfile .
-	docker login
-	docker push ${FULL_DOCKER_REPOSITORY}

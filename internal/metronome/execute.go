@@ -8,7 +8,7 @@ import (
 )
 
 // Start performs the metronome functionality
-func (m metronome) Start(ctx context.Context) {
+func (m App) Start(ctx context.Context) {
 	log.Printf("\n.:: starting metronome at %d BPM with %d beats (%s interval) for %v minute(s) ::.\n",
 		m.myMetronome.BPM,
 		m.myMetronome.Beats,
@@ -33,18 +33,15 @@ func (m metronome) Start(ctx context.Context) {
 			}
 
 			m.toBip(currentBeat)
-			m.bip = true
 		}
 	}
 }
 
-func (m *metronome) toBip(b int) {
-	str := "BIP %d | "
-
-	if m.bip {
-		m.bip = false
-		str = "bip %d | "
+func (m *App) toBip(b int) {
+	format := "bip %d | "
+	if b == 1 {
+		format = "BIP %d | "
 	}
 
-	fmt.Printf(str, b)
+	fmt.Printf(format, b)
 }

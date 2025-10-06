@@ -7,9 +7,9 @@ import (
 	"github.com/leonamsimoes/metronome/internal/domain"
 )
 
-type metronome struct {
+// App returns a struct to be implemented
+type App struct {
 	myMetronome domain.Metronome
-	bip         bool
 }
 
 func init() {
@@ -29,7 +29,7 @@ func init() {
 }
 
 // New returns a new metronome
-func New() metronome {
+func New() App {
 	mtr := domain.Metronome{
 		BPM:   domain.BPMDefault,
 		Beats: domain.BeatDefault,
@@ -41,7 +41,7 @@ func New() metronome {
 	flag.DurationVar(&mtr.Timer, domain.TimerKey, mtr.Timer, domain.TimerDescription)
 	flag.Parse()
 
-	return metronome{
+	return App{
 		myMetronome: mtr,
 	}
 }
