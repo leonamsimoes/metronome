@@ -33,26 +33,38 @@ While a metronome is a standard for **technical precision**, it is important to 
 
 # Installation
 
-1. **Clone the repository**:
+1. **Go install**:
+    ```bash
+    go install github.com/leonamsimoes/metronome@latest
+    ```
+
+2. **Clone the repository**:
     ```bash
     git clone https://github.com/leonamsimoes/metronome.git
     cd metronome
     ```
 
-2. **Install the project using Make**:
+    2a. **Install the project using Make**:
     ```bash
     make install
     ```
 
-3. **Run the executable**:
+    3a. **Run the executable**:
     After building, you will have the `metronome` binary ready to use.
 
+# Usage
 
 **Example: (default)**
-``metronome``
+```bash
+metronome
+```
 
 **Example: (with parameters)**
-``metronome -bpm=60 -beat=4``
+```bash
+metronome -bpm=60 -beat=4
+```
 
 **Example: (helper)**
-``metronome -help``
+```bash
+metronome -help
+```
