@@ -1,9 +1,5 @@
 PROJECT_NAME 		   = metronome
 PROJECT 	 		   = gihub.com/leonamsimoes/metronome
-CI_IMAGE_VERSION	   = 001
-DOCKER_REPOSITORY	   = leonamsimoes/projects
-FULL_DOCKER_REPOSITORY = ${DOCKER_REPOSITORY}:${PROJECT_NAME}_${CI_IMAGE_VERSION}
-
  
 install: version build # Install vendor
 	@echo "<.:: Running Go tests ::.>"
